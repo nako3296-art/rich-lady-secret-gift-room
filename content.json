@@ -1,0 +1,115 @@
+{
+  "brand": {
+    "name": "RICH LADY SECRET GIFT ROOM",
+    "profileImage": "nako-profile.jpg",
+    "logo": "nako-logo.png",
+    "profile": "潜在意識を豊かに設定する、なこです。自分の本当の望みに気づいて、もっと自由に、もっと豊かに。あなたらしい毎日を、一緒に育てていきましょう♡"
+  },
+  "line": {
+    "url": "https://line.me/R/oaMessage/%40712verhe",
+    "accountId": "@712verhe"
+  },
+  "gasUrl": "https://script.google.com/macros/s/AKfycbwse9ytI9Fzkt8hBZ08LSir6uRA_hG1z73ZIbA4VujkaVbuDXDZSYIxBBjqs3KJS9rr_Q/exec",
+  "privacyContactUrl": "",
+  "consentVersion": "2026-12-18-v1",
+  "consentText": "回答内容がなこに共有され、サービス提供やコンテンツ改善の参考として利用されることに同意します。",
+  "contents": [
+    {
+      "id": "ideal-self",
+      "type": "video",
+      "title": "理想の私に先になっちゃおう♡",
+      "subtitle": "潜在意識の設定変更ワーク会",
+      "description": "何かが叶うまで待たなくていい。今日から、あなたは理想のあなたになっていい。カードリーディングと3つのノートワークで、本当の望みに出会う時間。",
+      "youtubeId": "ThqC6Rb2BOQ",
+      "thumbnail": "lounge.png",
+      "durationLabel": "ワーク会アーカイブ",
+      "published": true,
+      "publishedAt": "2026-12-18",
+      "unlockPercent": 90,
+      "keyword": "設定ワーク",
+      "resourceUrl": "",
+      "gifts": [
+        {
+          "title": "理想の私設定ワークブック",
+          "url": "https://drive.google.com/file/d/1p7Q2H5jukEKAnvhK0RkiPtVDlqoTO3WT/view?usp=drive_link"
+        },
+        {
+          "title": "個別体験セッションご招待券",
+          "url": "https://line.me/R/oaMessage/%40712verhe/?%E5%80%8B%E5%88%A5%E7%9B%B8%E8%AB%87",
+          "keyword": "個別相談"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "label": "カードから感じたことは？",
+          "section": "WORK 01｜今の自分の気持ちに気づく",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        },
+        {
+          "id": "q2",
+          "label": "今、本当はどんなことを望んでいる？",
+          "section": "",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        },
+        {
+          "id": "q3",
+          "label": "私は何が叶ったら、理想の私になれると思っている？",
+          "section": "WORK 02｜理想の私になるための条件に気づく",
+          "required": true,
+          "maxLength": 1000,
+          "hint": "お金が増えたら豊かな私になれる。痩せたら魅力的な私になれる。実績ができたら自信を持てる。"
+        },
+        {
+          "id": "q4",
+          "label": "その条件がまだ叶っていなくても、今から理想の私として生きていいとしたら、どんな気持ちになる？",
+          "section": "",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        },
+        {
+          "id": "q5",
+          "label": "今日からどんな私として生きる？",
+          "section": "WORK 03｜今日からの私を設定する",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        },
+        {
+          "id": "q6",
+          "label": "その私は、どんな気持ちで過ごしている？",
+          "section": "",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        },
+        {
+          "id": "q7",
+          "label": "その私だったら、今日何をする？",
+          "section": "",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        },
+        {
+          "id": "q8",
+          "label": "今日のワーク会で印象に残ったことや、気づいたことを教えてください。",
+          "section": "REFLECTION｜今日の気づき",
+          "required": true,
+          "maxLength": 1000,
+          "hint": ""
+        }
+      ],
+      "cardFields": {
+        "identity": "q5",
+        "feeling": "q6",
+        "action": "q7"
+      }
+    }
+  ]
+}
